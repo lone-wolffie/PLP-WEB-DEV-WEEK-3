@@ -22,4 +22,9 @@ a {
 /*Universal selector*/
 * {
     font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+    font-weight: lighter;
+    text-align: right;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    line-height: 2.5;
 }
