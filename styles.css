@@ -17,6 +17,9 @@ a {
 /*Class selector*/
 .text-par {
     background-color: yellow;
+    border: 2px solid black;
+    padding: 50px;
+    margin: 30px;
 }
 
 /*Universal selector*/
@@ -27,4 +30,7 @@ a {
     text-transform: uppercase;
     letter-spacing: 5px;
     line-height: 2.5;
+    
 }
+
+
