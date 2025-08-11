@@ -1,3 +1,4 @@
+/*Element Selector*/
 p {
     font-size: 30px;
     color: green;
@@ -5,4 +6,20 @@ p {
 
 a {
     color: black;
+}
+
+/*ID selector*/
+#heading-one {
+    font-size: 50px;
+    color: red;
+}
+
+/*Class selector*/
+.text-par {
+    background-color: yellow;
+}
+
+/*Universal selector*/
+* {
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
 }
